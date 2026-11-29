@@ -1,0 +1,7 @@
+Stillwater Medical Device Hub
+Fictional project record | 29 November 2026
+
+Bench log: Sensor workbench
+Status: Operating today
+
+The signal generator and oscilloscope passed the opening check. A member team used the bench to compare a prototype sensor against a reference signal. The bench is available for member bookings.
